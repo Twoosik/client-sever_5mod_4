@@ -1,0 +1,5 @@
+[
+  { "title": "Купить молоко", "isCompleted": false },
+  { "title": "Сделать практическую работу", "isCompleted": true },
+  { "title": "Позвонить другу", "isCompleted": false }
+]
